@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #7F9EB6;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    align-items: center;
+    margin: auto;
+    padding: 36px;
+
+}
+.container p{
+    font-size: 18px;
+    margin: 16px;
+
+}
+.img{
+    height: 90%;
+    width: 90%;
+    margin-bottom: 16px;
+}
+.countdown{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+    font-size: 15px;
+    color:black;
+    min-width: 320px;
+}
+.countdownitem{
+    background-color:#F1B6C1;
+    padding: 6px;
+    min-width: 60px;
+}
+.expired{
+    color:#1D0049;
+    margin: auto;
+    background-color:#E1107C;
+}
